@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Cristian Gentile 👋
 
-<!--
-**ingergoS/ingergoS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BSc:** Computer and Automation Engineering; 
+🏫 **Politecnico di Bari**; 
+📍 **Taranto, Italy**
 
-Here are some ideas to get you started:
+I'm currently studying **Computer and Automation Engineering** at Politecnico di Bari.
+I'm interested in technology and software development, and I'm currently exploring different areas of Computer Engineering to understand which direction I want to pursue in my Master's degree.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔎 Areas I'm Interested In
+* 🔐 Cybersecurity
+* 🤖 Artificial Intelligence
+* ☁️ Cloud Computing
+* 💻 Software Engineering
+* 🌐 Computer Networks
+* ⚙️ Automation
+
+### 🚀 About My Profile
+This GitHub profile is just getting started.
+
+I plan to use it throughout my university journey to share:
+* University projects
+* Personal projects
+* Experiments
+* Notes and learning resources
+* Future cybersecurity and cloud projects
+
+I'm at the beginning of my journey, and this profile will grow alongside my skills and studies.
